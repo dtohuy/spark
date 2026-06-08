@@ -1,0 +1,38 @@
+# resource-managers Source Index
+
+This is a master index of subdirectories containing source files in the `resource-managers` module.
+
+## Documented Subdirectories
+
+- [kubernetes/core/src/main/scala/org/apache/spark/deploy/k8s](kubernetes/core/src/main/scala/org/apache/spark/deploy/k8s/README.md)
+- [kubernetes/core/src/main/scala/org/apache/spark/deploy/k8s/features](kubernetes/core/src/main/scala/org/apache/spark/deploy/k8s/features/README.md)
+- [kubernetes/core/src/main/scala/org/apache/spark/deploy/k8s/submit](kubernetes/core/src/main/scala/org/apache/spark/deploy/k8s/submit/README.md)
+- [kubernetes/core/src/main/scala/org/apache/spark/scheduler/cluster/k8s](kubernetes/core/src/main/scala/org/apache/spark/scheduler/cluster/k8s/README.md)
+- [kubernetes/core/src/main/scala/org/apache/spark/shuffle](kubernetes/core/src/main/scala/org/apache/spark/shuffle/README.md)
+- [kubernetes/core/src/test/scala/org/apache/spark/deploy/k8s](kubernetes/core/src/test/scala/org/apache/spark/deploy/k8s/README.md)
+- [kubernetes/core/src/test/scala/org/apache/spark/deploy/k8s/features](kubernetes/core/src/test/scala/org/apache/spark/deploy/k8s/features/README.md)
+- [kubernetes/core/src/test/scala/org/apache/spark/deploy/k8s/submit](kubernetes/core/src/test/scala/org/apache/spark/deploy/k8s/submit/README.md)
+- [kubernetes/core/src/test/scala/org/apache/spark/scheduler/cluster/k8s](kubernetes/core/src/test/scala/org/apache/spark/scheduler/cluster/k8s/README.md)
+- [kubernetes/core/src/test/scala/org/apache/spark/shuffle](kubernetes/core/src/test/scala/org/apache/spark/shuffle/README.md)
+- [kubernetes/core/volcano/src/main/scala/org/apache/spark/deploy/k8s/features](kubernetes/core/volcano/src/main/scala/org/apache/spark/deploy/k8s/features/README.md)
+- [kubernetes/core/volcano/src/test/scala/org/apache/spark/deploy/k8s/features](kubernetes/core/volcano/src/test/scala/org/apache/spark/deploy/k8s/features/README.md)
+- [kubernetes/integration-tests/src/test/java/org/apache/spark/deploy/k8s/integrationtest](kubernetes/integration-tests/src/test/java/org/apache/spark/deploy/k8s/integrationtest/README.md)
+- [kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest](kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/README.md)
+- [kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend](kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend/README.md)
+- [kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend/cloud](kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend/cloud/README.md)
+- [kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend/docker](kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend/docker/README.md)
+- [kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend/minikube](kubernetes/integration-tests/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/backend/minikube/README.md)
+- [kubernetes/integration-tests/tests](kubernetes/integration-tests/tests/README.md)
+- [kubernetes/integration-tests/volcano/src/test/scala/org/apache/spark/deploy/k8s/integrationtest](kubernetes/integration-tests/volcano/src/test/scala/org/apache/spark/deploy/k8s/integrationtest/README.md)
+- [yarn/src/main/java/org/apache/spark/deploy/yarn](yarn/src/main/java/org/apache/spark/deploy/yarn/README.md)
+- [yarn/src/main/scala/org/apache/spark/deploy/yarn](yarn/src/main/scala/org/apache/spark/deploy/yarn/README.md)
+- [yarn/src/main/scala/org/apache/spark/deploy/yarn/config](yarn/src/main/scala/org/apache/spark/deploy/yarn/config/README.md)
+- [yarn/src/main/scala/org/apache/spark/executor](yarn/src/main/scala/org/apache/spark/executor/README.md)
+- [yarn/src/main/scala/org/apache/spark/launcher](yarn/src/main/scala/org/apache/spark/launcher/README.md)
+- [yarn/src/main/scala/org/apache/spark/scheduler/cluster](yarn/src/main/scala/org/apache/spark/scheduler/cluster/README.md)
+- [yarn/src/main/scala/org/apache/spark/util](yarn/src/main/scala/org/apache/spark/util/README.md)
+- [yarn/src/test/scala/org/apache/spark/deploy/yarn](yarn/src/test/scala/org/apache/spark/deploy/yarn/README.md)
+- [yarn/src/test/scala/org/apache/spark/launcher](yarn/src/test/scala/org/apache/spark/launcher/README.md)
+- [yarn/src/test/scala/org/apache/spark/network/shuffle](yarn/src/test/scala/org/apache/spark/network/shuffle/README.md)
+- [yarn/src/test/scala/org/apache/spark/network/yarn](yarn/src/test/scala/org/apache/spark/network/yarn/README.md)
+- [yarn/src/test/scala/org/apache/spark/scheduler/cluster](yarn/src/test/scala/org/apache/spark/scheduler/cluster/README.md)

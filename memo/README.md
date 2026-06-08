@@ -81,3 +81,17 @@
 *   **核心职责**: 分布式图计算引擎。
 *   **详细拆解**: `graphx/graphx-details.md`
 *   **核心概念**: `VertexRDD`, `EdgeRDD`, `EdgeTriplet`, `Pregel` API 模型。
+
+## Python 与外部集成 (Python & Integrations)
+
+### 13. PySpark 模块 (`memo/python-source-readmes/`)
+*   **核心职责**: Spark 的 Python 语言绑定实现。
+*   **架构描述**: 涵盖 `core` (与 JVM 交互的上下文和 RDD), `sql` (DataFrame API 及 Catalyst 代理), `pandas` (Pandas API on Spark), 以及 `ml` (机器学习模块)。
+
+### 14. 资源管理器模块 (`memo/resource-managers-source-readmes/`)
+*   **核心职责**: 适配不同集群调度框架的资源分配与部署机制。
+*   **架构描述**: 涵盖 `yarn` (Spark on YARN 的 ApplicationMaster 与调度器实现) 和 `kubernetes` (Spark on K8s 的原生驱动器与执行器 Pod 生命周期管理)。
+
+### 15. 连接器模块 (`memo/connector-source-readmes/`)
+*   **核心职责**: 官方提供的数据源集成实现。
+*   **架构描述**: 涵盖 `kafka-0-10` (Direct DStream 及 Structured Streaming 结构化集成), `avro` (复杂嵌套数据类型的序列化支持), `protobuf` (基于 proto schema 的读写转换) 以及流处理相关的 `kinesis-asl` 集成。
