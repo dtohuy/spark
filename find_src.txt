@@ -1,0 +1,10 @@
+/Users/kiya/Documents/Workstation/open-source/spark/common/variant/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/sketch/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/network-yarn/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/network-common/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/utils/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/network-shuffle/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/utils-java/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/tags/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/unsafe/src
+/Users/kiya/Documents/Workstation/open-source/spark/common/kvstore/src
